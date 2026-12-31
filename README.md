@@ -2,10 +2,6 @@
 
 Use Frenzy BI to explore your store’s performance in Claude. The included skill helps Claude select a report, set the reporting period and explain results. The connector provides read-only access to the store you authorize.
 
-## Connect your store
-
-Open Frenzy BI in your Claude plugins and look under Connectors. Use your existing Frenzy BI connection if available. Otherwise select Connect, sign in through Frenzy and confirm the intended store before granting access. On Team or Enterprise, an organization owner may need to add the connector first. Keep credentials out of chat.
-
 ## Questions to try
 
 - What can I ask Frenzy BI? Explain without running a query.
