@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "frenzy-bi": {
+      "type": "http",
+      "url": "https://mcp.search.plugin.frenzy.ai/mcp"
+    }
+  }
+}
