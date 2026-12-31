@@ -1,0 +1,11 @@
+{
+  "name": "frenzy-bi",
+  "displayName": "Frenzy BI",
+  "version": "0.1.0",
+  "description": "Explore store revenue, product clicks, search performance, conversion rates and saved reports with the Frenzy BI connector.",
+  "author": {
+    "name": "Frenzy AI",
+    "url": "https://www.frenzy.ai/"
+  },
+  "license": "Apache-2.0"
+}
