@@ -2,9 +2,9 @@
 
 Choose a period summary for one percentage, a placement trend for a series, or the shared chart for several click-through series. A click-through rate (CTR) measures engagement. For money after clicks, use sales.md. No catalog entry gives a universal store conversion rate. Ask which placement or which explicitly defined calculation the customer wants. Never silently substitute orders divided by sessions.
 
-The rate templates divide summed numerator counts by summed denominator counts, multiply by 100 and round to three decimal places. On covered data, zero over zero becomes zero and a positive count over zero yields null. Use the returned rate. To combine disjoint complete buckets for the same measure and scope, divide summed counts rather than averaging percentages. Per-placement upstream event definitions are not fully specified. Direct product visits use an all-session denominator even when the numerator is filtered.
+Rates are summed numerators divided by summed denominators, shown as percentages to three decimal places. On covered data, zero over zero becomes zero and a positive count over zero yields null. Use the returned rate. To combine disjoint complete buckets for the same measure and scope, divide summed counts rather than averaging percentages. Do not assume placements define events the same way. Direct product visits use an all-session denominator even when the numerator is filtered.
 
-A missing configuration targets the precomputed overall rate. For several placements, compare percentages only for the same measure and period. Multiple configuration IDs filter the counts together, without a per-configuration output column. Use separate scoped results for a requested comparison of configurations. The shared chart uses placement keys, not sales labels. No CTR entry exists for trending suggestions, post-purchase or direct product visits.
+Without a configuration filter the result is the overall rate. For several placements, compare percentages only for the same measure and period. Multiple configuration IDs filter the counts together, without a per-configuration output column. Use separate scoped results for a requested comparison of configurations. The shared chart uses placement keys, not sales labels. No CTR entry exists for trending suggestions, post-purchase or direct product visits.
 
 ## Several placements
 
