@@ -1,6 +1,6 @@
 # Input profiles and output fields
 
-Look up the profile beside the example question. These are internal spellings from the public catalog. Use only required and applicable optional filters **in addition to** the query ID, bounds, timezone and permitted comparison dates in requests.md. A dash means none. Columns are the base fields before comparisons. Metrics describe output values. Only the placement sales chart accepts a metric filter.
+Look up the profile beside the example question. Use these spellings exactly. Use only required and applicable optional filters **in addition to** the query ID, bounds, timezone and permitted comparison dates in requests.md. A dash means none. Columns are the base fields before comparisons. Metrics describe output values. Only the placement sales chart accepts a metric filter.
 
 | Profile | Required filters | Optional filters | Columns |
 | --- | --- | --- | --- |
